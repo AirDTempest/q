@@ -27,7 +27,7 @@
   },
   {
     "id": "3",
-    "character": "Winston Smith (o prolach)",
+    "character": "Winston Smith",
     "title": "1984",
     "author": "George Orwell",
     "text": {
@@ -89,5 +89,18 @@
     },
     "isFavorite": false,
     "cardLang": "pl"
-  }
+  },
+  {
+  "id": "8",
+  "character": "Kamina",
+  "title": "Tengen Toppa Gurren Lagann",
+  "author": "Gainax",
+  "text": {
+    "pl": "Nie wierz w siebie! Uwierz w mnie, który wierzy w ciebie!",
+    "en": "Don't believe in yourself! Believe in the me that believes in you!",
+    "de": "Glaube nicht an dich selbst! Glaube an mich, der an dich glaubt!"
+  },
+  "isFavorite": false,
+  "cardLang": "pl"
+}
 ]
